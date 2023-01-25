@@ -10,8 +10,6 @@
 - [라이트 하우스 점수 올리기](https://github.com/penguinAndCat/puzzle/wiki/%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%95%98%EC%9A%B0%EC%8A%A4-%EC%A0%90%EC%88%98-%EC%98%AC%EB%A6%AC%EA%B8%B0)
     1. [이미지 최적화](https://github.com/penguinAndCat/puzzle/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94)
     2. [Webpack bundle diet](https://github.com/penguinAndCat/puzzle/wiki/Webpack-bundle-diet)
-- [이미지 최적화](https://github.com/penguinAndCat/puzzle/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [Webpack bundle diet](https://github.com/penguinAndCat/puzzle/wiki/Webpack-bundle-diet)
 ### 일정
 - [일정 관리](https://github.com/penguinAndCat/puzzle/wiki/%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC)
 - [배포 직전 스프린트](https://github.com/penguinAndCat/puzzle/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
